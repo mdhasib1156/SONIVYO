@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — HT Skills Hub</title>
+<meta name="description" content="Privacy Policy for HT Skills Hub Android and Windows applications, including Tifanya AI.">
+<style>
+:root{
+  --bg:#ffffff; --bg-soft:#f7f7f9; --card:rgba(255,255,255,.72); --card-solid:#ffffff;
+  --text:#0b0b0b; --muted:#5b5b63; --border:rgba(11,11,11,.10);
+  --grad:linear-gradient(135deg,#dce8ff 10%,#873ad6 53%,#fa2b92 85%);
+  --grad2:linear-gradient(135deg,#7a4dff,#d03fb0);
+  --shadow:0 18px 50px rgba(60,30,110,.12);
+}
+html[data-theme="dark"]{
+  --bg:#000000; --bg-soft:#0c0c0e; --card:rgba(20,20,24,.72); --card-solid:#101014;
+  --text:#ffffff; --muted:#a7a7b0; --border:rgba(255,255,255,.12);
+  --shadow:0 18px 50px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans Bengali","Hind Siliguri",sans-serif;
+  background:var(--bg); color:var(--text); line-height:1.75; transition:background .3s,color .3s;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(560px 380px at 12% -6%, rgba(135,58,214,.16), transparent 65%),
+    radial-gradient(560px 380px at 92% 4%, rgba(250,43,146,.13), transparent 65%),
+    radial-gradient(700px 500px at 50% 115%, rgba(122,77,255,.10), transparent 65%);
+}
+header{
+  position:sticky; top:0; z-index:50; backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
+  background:var(--card); border-bottom:1px solid var(--border);
+}
+.bar{max-width:920px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:14px}
+.logo{
+  width:46px;height:46px;border-radius:14px;background:var(--grad);flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:18px;letter-spacing:.5px;
+  box-shadow:0 8px 22px rgba(135,58,214,.35);
+}
+.brand{flex:1;min-width:0}
+.brand b{font-size:19px;display:block;line-height:1.25}
+.brand span{font-size:13px;color:var(--muted)}
+.controls{display:flex;gap:8px;flex:0 0 auto}
+.pill{
+  border:1px solid var(--border);background:var(--card-solid);color:var(--text);cursor:pointer;
+  padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;transition:.2s;font-family:inherit;
+}
+.pill:hover{transform:translateY(-1px)}
+.pill.active{background:var(--grad2);color:#fff;border-color:transparent}
+main{max-width:920px;margin:0 auto;padding:34px 20px 70px}
+.hero{
+  background:var(--card);border:1px solid var(--border);border-radius:26px;padding:36px 32px;
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:var(--shadow);margin-bottom:26px;
+}
+.hero h1{font-size:34px;line-height:1.25;margin-bottom:10px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:680px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{border:1px solid var(--border);background:var(--bg-soft);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:600}
+.chip a{color:inherit;text-decoration:none}
+.toc{
+  background:var(--card);border:1px solid var(--border);border-radius:22px;padding:24px 28px;
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);margin-bottom:26px;
+}
+.toc h2{font-size:17px;margin-bottom:12px}
+.toc ol{margin-left:20px;color:var(--muted)}
+.toc a{color:var(--text);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+section.card{
+  background:var(--card);border:1px solid var(--border);border-radius:22px;padding:28px 32px;margin-bottom:18px;
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+}
+section.card h2{font-size:21px;margin-bottom:12px;display:flex;align-items:center;gap:12px}
+.num{
+  width:32px;height:32px;border-radius:10px;background:var(--grad);color:#fff;flex:0 0 auto;
+  display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;
+}
+section.card p{margin-bottom:12px;color:var(--text)}
+section.card ul{margin:0 0 14px 22px}
+section.card li{margin-bottom:7px}
+.muted{color:var(--muted)}
+a{color:#873ad6}
+html[data-theme="dark"] a{color:#d98cff}
+.contact-box{
+  border-radius:18px;padding:22px 24px;background:var(--grad);color:#fff;margin-top:6px;
+}
+.contact-box a{color:#fff;font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:10px 20px 46px}
+.lang-bn{display:none}
+body.bn .lang-en{display:none}
+body.bn .lang-bn{display:block}
+span.lang-bn{display:none}
+body.bn span.lang-bn{display:inline}
+body.bn span.lang-en{display:none}
+@media(max-width:640px){
+  .hero{padding:28px 22px}.hero h1{font-size:27px}
+  section.card{padding:22px 20px}.brand span{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="logo">HT</div>
+    <div class="brand">
+      <b>HT Skills Hub</b>
+      <span><span class="lang-en">Privacy Policy · Android &amp; Windows Apps</span><span class="lang-bn">প্রাইভেসি পলিসি · Android ও Windows অ্যাপ</span></span>
+    </div>
+    <div class="controls">
+      <button class="pill active" id="btn-en" onclick="setLang('en')">English</button>
+      <button class="pill" id="btn-bn" onclick="setLang('bn')">বাংলা</button>
+      <button class="pill" id="btn-theme" onclick="toggleTheme()" aria-label="Toggle dark mode">◐</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="lang-en">
+      <h1>Privacy <span class="grad-text">Policy</span></h1>
+      <p>This Privacy Policy explains how HT Skills Hub collects, uses, and protects your information when you use our Android and Windows applications, including Tifanya AI and our other apps and tools.</p>
+    </div>
+    <div class="lang-bn">
+      <h1>প্রাইভেসি <span class="grad-text">পলিসি</span></h1>
+      <p>এই প্রাইভেসি পলিসিতে বলা হয়েছে, আপনি যখন আমাদের Android ও Windows অ্যাপ্লিকেশন — যার মধ্যে Tifanya AI এবং আমাদের অন্যান্য অ্যাপ ও টুল রয়েছে — ব্যবহার করেন, তখন HT Skills Hub কীভাবে আপনার তথ্য সংগ্রহ, ব্যবহার ও সুরক্ষিত রাখে।</p>
+    </div>
+    <div class="meta">
+      <span class="chip"><span class="lang-en">Effective date: December 14, 2026</span><span class="lang-bn">কার্যকর তারিখ: ১৪ ডিসেম্বর ২০২৬</span></span>
+      <span class="chip">Android · Windows</span>
+      <span class="chip"><a href="mailto:mdahasib1@gmail.com">mdahasib1@gmail.com</a></span>
+    </div>
+  </div>
+
+  <!-- ============ ENGLISH ============ -->
+  <div class="lang-en">
+    <nav class="toc">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#en-1">Who we are</a></li>
+        <li><a href="#en-2">Information we collect</a></li>
+        <li><a href="#en-3">Permissions we may request</a></li>
+        <li><a href="#en-4">How we use your information</a></li>
+        <li><a href="#en-5">AI and server processing</a></li>
+        <li><a href="#en-6">Sharing of information</a></li>
+        <li><a href="#en-7">Data retention</a></li>
+        <li><a href="#en-8">Your rights and choices</a></li>
+        <li><a href="#en-9">Deleting your data</a></li>
+        <li><a href="#en-10">Children's privacy</a></li>
+        <li><a href="#en-11">Security</a></li>
+        <li><a href="#en-12">Offline and on-device data</a></li>
+        <li><a href="#en-13">Cookies (this website)</a></li>
+        <li><a href="#en-14">Changes to this policy</a></li>
+        <li><a href="#en-15">Contact us</a></li>
+      </ol>
+    </nav>
+
+    <section class="card" id="en-1"><h2><span class="num">1</span>Who we are</h2>
+      <p>HT Skills Hub ("we", "us", "our") develops applications for Android and Windows, including the Tifanya AI assistant and desktop tools. This policy applies to all HT Skills Hub apps on Android and Windows, unless a specific app shows its own separate policy. Features differ between apps; where this policy describes a feature, it applies only when you use an app that offers that feature.</p>
+    </section>
+
+    <section class="card" id="en-2"><h2><span class="num">2</span>Information we collect</h2>
+      <p>Depending on the app and the features you use, we may collect:</p>
+      <ul>
+        <li><strong>Account information</strong> — if you create an account or sign in, your name, email address, and profile details you provide.</li>
+        <li><strong>Content you provide</strong> — messages and prompts you type, voice input, images, audio, documents, and other files you attach, upload, or ask the app to process, as well as content generated for you (such as AI replies, generated images, audio, documents, or code).</li>
+        <li><strong>App and device information</strong> — device model, operating system version, app version, language settings, and basic diagnostic information such as crash or error logs, used to keep the app working correctly.</li>
+        <li><strong>Settings and preferences</strong> — your in-app choices, such as language, theme, custom instructions, saved memory, projects, chat history, and tool configurations.</li>
+        <li><strong>Support communications</strong> — information you send us when you contact us for help.</li>
+      </ul>
+      <p>We do not ask for sensitive personal information such as your national ID, bank details, or passwords for other services. Please do not share such information in chats or files.</p>
+    </section>
+
+    <section class="card" id="en-3"><h2><span class="num">3</span>Permissions we may request</h2>
+      <p>Our apps request a permission only when a feature needs it, and you can allow or deny it in your device settings:</p>
+      <ul>
+        <li><strong>Microphone</strong> — for voice input, voice notes, and voice features. Audio is processed to convert speech to text or to provide the voice feature you requested.</li>
+        <li><strong>Camera</strong> — for taking photos, scanning documents or QR codes, or attaching images, when you choose to use these features.</li>
+        <li><strong>Storage / files / photos</strong> — to let you attach, open, save, export, or download files and generated content.</li>
+        <li><strong>Notifications</strong> — to show reminders or alerts you set up inside the app.</li>
+        <li><strong>Local network (Windows tools)</strong> — some Windows tools work with devices on your own local network (for example, discovering and managing network devices). Information about your local devices is used inside the app to provide that feature.</li>
+        <li><strong>Audio devices (Windows sound apps)</strong> — to detect and manage your speakers, headphones, and other audio outputs so sound features can work.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="en-4"><h2><span class="num">4</span>How we use your information</h2>
+      <ul>
+        <li>To provide the features you request, such as answering questions, generating content, voice features, and device or network tools.</li>
+        <li>To save your chats, projects, files, and settings so you can continue where you left off.</li>
+        <li>To operate, maintain, secure, and improve our apps, including fixing bugs and understanding which features are used.</li>
+        <li>To respond to your support requests and communicate important updates about the apps.</li>
+        <li>To comply with legal obligations and protect against misuse or fraud.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="en-5"><h2><span class="num">5</span>AI and server processing</h2>
+      <p>Some features — such as AI chat replies, image, audio, or document generation, voice generation, and web search — are processed on our servers or by third-party AI and service providers that we use to deliver these features. When you use such a feature, the content needed for that request (for example, your prompt and any file you attached) is sent securely to the server or provider, processed, and the result is returned to your app.</p>
+      <p>These providers process your content only to provide the requested feature and under their own privacy and security commitments. AI-generated content may sometimes be inaccurate; please verify important information independently.</p>
+    </section>
+
+    <section class="card" id="en-6"><h2><span class="num">6</span>Sharing of information</h2>
+      <p><strong>We do not sell your personal data.</strong> We share information only in these cases:</p>
+      <ul>
+        <li>With service providers (such as AI, hosting, or analytics providers) who process data on our behalf to operate app features.</li>
+        <li>When you choose to share content yourself, for example by exporting a chat or sending a file to another app.</li>
+        <li>When required by law, legal process, or to protect the rights, safety, and security of our users, our apps, or the public.</li>
+        <li>In connection with a merger, acquisition, or transfer of our business, with notice to you where required.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="en-7"><h2><span class="num">7</span>Data retention</h2>
+      <p>We keep your information only as long as needed to provide the app features, maintain your account and saved content, and meet legal or security requirements. Content stored on your device remains there until you delete it or uninstall the app. Content processed on servers is retained only for the period needed to provide the service and then deleted or anonymised, unless a longer period is required by law.</p>
+    </section>
+
+    <section class="card" id="en-8"><h2><span class="num">8</span>Your rights and choices</h2>
+      <p>Depending on your location, you may have the right to access, correct, export, or delete your personal data, and to object to or restrict certain processing. Inside our apps, where available, you can:</p>
+      <ul>
+        <li>View, edit, archive, or delete chats, projects, files, and saved memory.</li>
+        <li>Export your data using the app's data controls.</li>
+        <li>Turn permissions (microphone, camera, storage, notifications) on or off at any time in your device settings.</li>
+        <li>Use the app lock / PIN feature, where available, to protect access on your device.</li>
+      </ul>
+      <p>To exercise any right, contact us at the email below. We will respond within a reasonable time.</p>
+    </section>
+
+    <section class="card" id="en-9"><h2><span class="num">9</span>Deleting your data</h2>
+      <p>You can delete chats and content inside the app at any time. To request deletion of your account and associated personal data held by us, email us at <a href="mailto:mdahasib1@gmail.com">mdahasib1@gmail.com</a> from the email address linked to your account, with the subject "Delete my data". We will verify the request and delete the data, except where we must keep certain information for legal or security reasons.</p>
+    </section>
+
+    <section class="card" id="en-10"><h2><span class="num">10</span>Children's privacy</h2>
+      <p>Our apps are not directed to children under 13 (or the minimum age required in your country). We do not knowingly collect personal data from children. If you believe a child has provided us personal data, contact us and we will delete it.</p>
+    </section>
+
+    <section class="card" id="en-11"><h2><span class="num">11</span>Security</h2>
+      <p>We use reasonable technical and organisational measures to protect your information, including encrypted connections (HTTPS/TLS) between the app and our servers. No method of transmission or storage is completely secure, so we cannot guarantee absolute security. Please keep your device and account credentials safe.</p>
+    </section>
+
+    <section class="card" id="en-12"><h2><span class="num">12</span>Offline and on-device data</h2>
+      <p>Many features work partly or fully on your device. Data stored locally — such as settings, downloaded or generated files, and offline content — stays on your device and is removed when you delete it in the app or uninstall the app. Local tools (for example, calculators, converters, reminders, or local network and audio tools on Windows) process information on your device unless a feature clearly requires a server connection.</p>
+    </section>
+
+    <section class="card" id="en-13"><h2><span class="num">13</span>Cookies (this website)</h2>
+      <p>This privacy policy page itself does not use tracking cookies and does not collect personal data. The hosting platform (GitHub Pages) may process basic technical information, such as IP addresses in server logs, under its own privacy policy.</p>
+    </section>
+
+    <section class="card" id="en-14"><h2><span class="num">14</span>Changes to this policy</h2>
+      <p>We may update this policy when our apps or legal requirements change. The updated version will be published on this page with a new effective date. Continued use of our apps after an update means you accept the updated policy.</p>
+    </section>
+
+    <section class="card" id="en-15"><h2><span class="num">15</span>Contact us</h2>
+      <p>Questions, requests, or concerns about this policy or your data:</p>
+      <div class="contact-box">
+        <strong>HT Skills Hub</strong><br>
+        Email: <a href="mailto:mdahasib1@gmail.com">mdahasib1@gmail.com</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ BANGLA ============ -->
+  <div class="lang-bn">
+    <nav class="toc">
+      <h2>সূচিপত্র</h2>
+      <ol>
+        <li><a href="#bn-1">আমরা কারা</a></li>
+        <li><a href="#bn-2">আমরা যেসব তথ্য সংগ্রহ করি</a></li>
+        <li><a href="#bn-3">যেসব পারমিশন চাইতে পারি</a></li>
+        <li><a href="#bn-4">তথ্য কীভাবে ব্যবহার করি</a></li>
+        <li><a href="#bn-5">AI ও সার্ভার প্রসেসিং</a></li>
+        <li><a href="#bn-6">তথ্য শেয়ার করা</a></li>
+        <li><a href="#bn-7">তথ্য সংরক্ষণের সময়কাল</a></li>
+        <li><a href="#bn-8">আপনার অধিকার ও পছন্দ</a></li>
+        <li><a href="#bn-9">আপনার ডেটা মুছে ফেলা</a></li>
+        <li><a href="#bn-10">শিশুদের প্রাইভেসি</a></li>
+        <li><a href="#bn-11">নিরাপত্তা</a></li>
+        <li><a href="#bn-12">অফলাইন ও ডিভাইসে থাকা ডেটা</a></li>
+        <li><a href="#bn-13">কুকিজ (এই ওয়েবসাইট)</a></li>
+        <li><a href="#bn-14">পলিসির পরিবর্তন</a></li>
+        <li><a href="#bn-15">যোগাযোগ</a></li>
+      </ol>
+    </nav>
+
+    <section class="card" id="bn-1"><h2><span class="num">১</span>আমরা কারা</h2>
+      <p>HT Skills Hub ("আমরা") Android ও Windows-এর জন্য অ্যাপ্লিকেশন তৈরি করে, যার মধ্যে Tifanya AI অ্যাসিস্ট্যান্ট এবং ডেস্কটপ টুল রয়েছে। কোনো নির্দিষ্ট অ্যাপে আলাদা পলিসি না থাকলে এই পলিসি HT Skills Hub-এর সব Android ও Windows অ্যাপের ক্ষেত্রে প্রযোজ্য। অ্যাপভেদে ফিচার আলাদা হতে পারে; এই পলিসিতে কোনো ফিচারের কথা বলা হলে তা শুধু সেই অ্যাপ ব্যবহারের ক্ষেত্রেই প্রযোজ্য যেখানে ওই ফিচার আছে।</p>
+    </section>
+
+    <section class="card" id="bn-2"><h2><span class="num">২</span>আমরা যেসব তথ্য সংগ্রহ করি</h2>
+      <p>অ্যাপ ও আপনি যেসব ফিচার ব্যবহার করেন তার ওপর নির্ভর করে আমরা সংগ্রহ করতে পারি:</p>
+      <ul>
+        <li><strong>অ্যাকাউন্টের তথ্য</strong> — অ্যাকাউন্ট খুললে বা সাইন ইন করলে আপনার দেওয়া নাম, ইমেইল ঠিকানা ও প্রোফাইলের তথ্য।</li>
+        <li><strong>আপনার দেওয়া কন্টেন্ট</strong> — আপনার লেখা মেসেজ ও প্রম্পট, ভয়েস ইনপুট, ছবি, অডিও, ডকুমেন্ট এবং অন্য যেসব ফাইল আপনি যুক্ত করেন, আপলোড করেন বা প্রসেস করতে বলেন; সেই সঙ্গে আপনার জন্য তৈরি করা কন্টেন্ট (যেমন AI উত্তর, তৈরি করা ছবি, অডিও, ডকুমেন্ট বা কোড)।</li>
+        <li><strong>অ্যাপ ও ডিভাইসের তথ্য</strong> — ডিভাইসের মডেল, অপারেটিং সিস্টেমের সংস্করণ, অ্যাপের সংস্করণ, ভাষার সেটিংস এবং অ্যাপ ঠিকমতো চালাতে প্রয়োজনীয় সাধারণ ডায়াগনস্টিক তথ্য, যেমন ক্র্যাশ বা এরর লগ।</li>
+        <li><strong>সেটিংস ও পছন্দ</strong> — অ্যাপের ভেতরে আপনার বেছে নেওয়া ভাষা, থিম, কাস্টম নির্দেশনা, সংরক্ষিত মেমোরি, প্রজেক্ট, চ্যাট হিস্ট্রি ও টুলের কনফিগারেশন।</li>
+        <li><strong>সাপোর্ট যোগাযোগ</strong> — সাহায্যের জন্য আমাদের কাছে পাঠানো তথ্য।</li>
+      </ul>
+      <p>আমরা জাতীয় পরিচয়পত্র, ব্যাংকের তথ্য বা অন্য সার্ভিসের পাসওয়ার্ডের মতো সংবেদনশীল ব্যক্তিগত তথ্য চাই না। অনুগ্রহ করে চ্যাট বা ফাইলে এমন তথ্য শেয়ার করবেন না।</p>
+    </section>
+
+    <section class="card" id="bn-3"><h2><span class="num">৩</span>যেসব পারমিশন চাইতে পারি</h2>
+      <p>কোনো ফিচারের জন্য প্রয়োজন হলেই কেবল পারমিশন চাওয়া হয়, এবং ডিভাইসের সেটিংস থেকে আপনি তা অনুমতি দিতে বা বন্ধ করতে পারেন:</p>
+      <ul>
+        <li><strong>মাইক্রোফোন</strong> — ভয়েস ইনপুট, ভয়েস নোট ও ভয়েস ফিচারের জন্য। কথা থেকে লেখা তৈরি করতে বা আপনার চাওয়া ভয়েস ফিচার দিতে অডিও প্রসেস করা হয়।</li>
+        <li><strong>ক্যামেরা</strong> — আপনি চাইলে ছবি তোলা, ডকুমেন্ট বা QR কোড স্ক্যান করা, কিংবা ছবি যুক্ত করার জন্য।</li>
+        <li><strong>স্টোরেজ / ফাইল / ছবি</strong> — ফাইল ও তৈরি করা কন্টেন্ট যুক্ত করা, খোলা, সেভ, এক্সপোর্ট বা ডাউনলোড করার জন্য।</li>
+        <li><strong>নোটিফিকেশন</strong> — অ্যাপে আপনার সেট করা রিমাইন্ডার বা অ্যালার্ট দেখানোর জন্য।</li>
+        <li><strong>লোকাল নেটওয়ার্ক (Windows টুল)</strong> — কিছু Windows টুল আপনার নিজের লোকাল নেটওয়ার্কের ডিভাইস নিয়ে কাজ করে (যেমন নেটওয়ার্ক ডিভাইস খুঁজে বের করা ও পরিচালনা)। আপনার লোকাল ডিভাইসের তথ্য ওই ফিচার দেওয়ার জন্যই অ্যাপের ভেতরে ব্যবহার হয়।</li>
+        <li><strong>অডিও ডিভাইস (Windows সাউন্ড অ্যাপ)</strong> — সাউন্ড ফিচার কাজ করাতে আপনার স্পিকার, হেডফোন ও অন্যান্য অডিও আউটপুট শনাক্ত ও পরিচালনার জন্য।</li>
+      </ul>
+    </section>
+
+    <section class="card" id="bn-4"><h2><span class="num">৪</span>তথ্য কীভাবে ব্যবহার করি</h2>
+      <ul>
+        <li>আপনার চাওয়া ফিচার দিতে — যেমন প্রশ্নের উত্তর, কন্টেন্ট তৈরি, ভয়েস ফিচার এবং ডিভাইস বা নেটওয়ার্ক টুল।</li>
+        <li>আপনার চ্যাট, প্রজেক্ট, ফাইল ও সেটিংস সেভ রাখতে, যাতে যেখানে ছেড়েছিলেন সেখান থেকে আবার শুরু করতে পারেন।</li>
+        <li>অ্যাপ পরিচালনা, রক্ষণাবেক্ষণ, নিরাপত্তা ও উন্নতির জন্য — যার মধ্যে বাগ ঠিক করা ও কোন ফিচার ব্যবহৃত হচ্ছে তা বোঝা অন্তর্ভুক্ত।</li>
+        <li>আপনার সাপোর্ট অনুরোধের উত্তর দিতে এবং অ্যাপ সম্পর্কে গুরুত্বপূর্ণ আপডেট জানাতে।</li>
+        <li>আইনি বাধ্যবাধকতা মানতে এবং অপব্যবহার বা জালিয়াতি থেকে রক্ষা করতে।</li>
+      </ul>
+    </section>
+
+    <section class="card" id="bn-5"><h2><span class="num">৫</span>AI ও সার্ভার প্রসেসিং</h2>
+      <p>কিছু ফিচার — যেমন AI চ্যাটের উত্তর, ছবি, অডিও বা ডকুমেন্ট তৈরি, ভয়েস জেনারেশন এবং ওয়েব সার্চ — আমাদের সার্ভারে অথবা এই ফিচারগুলো দিতে আমরা যেসব তৃতীয় পক্ষের AI ও সার্ভিস প্রোভাইডার ব্যবহার করি তাদের মাধ্যমে প্রসেস হয়। এমন ফিচার ব্যবহার করলে ওই অনুরোধের জন্য প্রয়োজনীয় কন্টেন্ট (যেমন আপনার প্রম্পট ও যুক্ত করা ফাইল) নিরাপদভাবে সার্ভার বা প্রোভাইডারের কাছে পাঠানো হয়, প্রসেস হয় এবং ফলাফল আপনার অ্যাপে ফিরে আসে।</p>
+      <p>এই প্রোভাইডাররা শুধু আপনার চাওয়া ফিচার দেওয়ার জন্যই আপনার কন্টেন্ট প্রসেস করে এবং তাদের নিজস্ব প্রাইভেসি ও নিরাপত্তা প্রতিশ্রুতি মেনে চলে। AI-তৈরি কন্টেন্ট মাঝে মাঝে ভুল হতে পারে; গুরুত্বপূর্ণ তথ্য নিজে যাচাই করে নিন।</p>
+    </section>
+
+    <section class="card" id="bn-6"><h2><span class="num">৬</span>তথ্য শেয়ার করা</h2>
+      <p><strong>আমরা আপনার ব্যক্তিগত ডেটা বিক্রি করি না।</strong> শুধু নিচের ক্ষেত্রে তথ্য শেয়ার করা হয়:</p>
+      <ul>
+        <li>সার্ভিস প্রোভাইডারদের (যেমন AI, হোস্টিং বা অ্যানালিটিক্স প্রোভাইডার) সঙ্গে, যারা অ্যাপের ফিচার চালাতে আমাদের পক্ষে ডেটা প্রসেস করে।</li>
+        <li>আপনি নিজে কন্টেন্ট শেয়ার করলে — যেমন চ্যাট এক্সপোর্ট করা বা অন্য অ্যাপে ফাইল পাঠানো।</li>
+        <li>আইন বা আইনি প্রক্রিয়ায় প্রয়োজন হলে, অথবা আমাদের ব্যবহারকারী, অ্যাপ বা জনসাধারণের অধিকার, নিরাপত্তা ও সুরক্ষার জন্য।</li>
+        <li>আমাদের ব্যবসার একীভূতকরণ, অধিগ্রহণ বা হস্তান্তরের ক্ষেত্রে, প্রয়োজনে আপনাকে জানিয়ে।</li>
+      </ul>
+    </section>
+
+    <section class="card" id="bn-7"><h2><span class="num">৭</span>তথ্য সংরক্ষণের সময়কাল</h2>
+      <p>অ্যাপের ফিচার দিতে, আপনার অ্যাকাউন্ট ও সেভ করা কন্টেন্ট রাখতে এবং আইনি বা নিরাপত্তার প্রয়োজন মেটাতে যতদিন দরকার, শুধু ততদিনই আমরা আপনার তথ্য রাখি। ডিভাইসে থাকা কন্টেন্ট আপনি মুছে না ফেলা বা অ্যাপ আনইনস্টল না করা পর্যন্ত সেখানেই থাকে। সার্ভারে প্রসেস হওয়া কন্টেন্ট সার্ভিস দেওয়ার জন্য প্রয়োজনীয় সময় পর্যন্ত রেখে তারপর মুছে ফেলা বা বেনামি করা হয়, আইনে বেশি সময় রাখতে না বললে।</p>
+    </section>
+
+    <section class="card" id="bn-8"><h2><span class="num">৮</span>আপনার অধিকার ও পছন্দ</h2>
+      <p>আপনার অবস্থানের ওপর নির্ভর করে আপনার ব্যক্তিগত ডেটা দেখা, সংশোধন, এক্সপোর্ট বা মুছে ফেলার এবং নির্দিষ্ট প্রসেসিংয়ে আপত্তি বা সীমাবদ্ধতা দেওয়ার অধিকার থাকতে পারে। আমাদের অ্যাপে যেখানে সুবিধা আছে, সেখানে আপনি:</p>
+      <ul>
+        <li>চ্যাট, প্রজেক্ট, ফাইল ও সংরক্ষিত মেমোরি দেখতে, এডিট, আর্কাইভ বা মুছে ফেলতে পারেন।</li>
+        <li>অ্যাপের ডেটা কন্ট্রোল দিয়ে আপনার ডেটা এক্সপোর্ট করতে পারেন।</li>
+        <li>ডিভাইসের সেটিংস থেকে যেকোনো সময় পারমিশন (মাইক্রোফোন, ক্যামেরা, স্টোরেজ, নোটিফিকেশন) চালু বা বন্ধ করতে পারেন।</li>
+        <li>সুবিধা থাকলে অ্যাপ লক / PIN দিয়ে ডিভাইসে প্রবেশ সুরক্ষিত রাখতে পারেন।</li>
+      </ul>
+      <p>যেকোনো অধিকার প্রয়োগ করতে নিচের ইমেইলে যোগাযোগ করুন। আমরা যুক্তিসংগত সময়ের মধ্যে উত্তর দেব।</p>
+    </section>
+
+    <section class="card" id="bn-9"><h2><span class="num">৯</span>আপনার ডেটা মুছে ফেলা</h2>
+      <p>অ্যাপের ভেতরে যেকোনো সময় চ্যাট ও কন্টেন্ট মুছে ফেলতে পারেন। আপনার অ্যাকাউন্ট ও আমাদের কাছে থাকা সংশ্লিষ্ট ব্যক্তিগত ডেটা মুছে ফেলার অনুরোধ করতে, অ্যাকাউন্টের সঙ্গে যুক্ত ইমেইল থেকে <a href="mailto:mdahasib1@gmail.com">mdahasib1@gmail.com</a> ঠিকানায় "Delete my data" বিষয় দিয়ে ইমেইল করুন। আমরা অনুরোধ যাচাই করে ডেটা মুছে ফেলব, আইনি বা নিরাপত্তার কারণে কিছু তথ্য রাখতে বাধ্য না হলে।</p>
+    </section>
+
+    <section class="card" id="bn-10"><h2><span class="num">১০</span>শিশুদের প্রাইভেসি</h2>
+      <p>আমাদের অ্যাপ ১৩ বছরের কম বয়সী শিশুদের (বা আপনার দেশে প্রয়োজনীয় ন্যূনতম বয়সের কম বয়সীদের) জন্য নয়। আমরা জেনেশুনে শিশুদের ব্যক্তিগত ডেটা সংগ্রহ করি না। কোনো শিশু আমাদের ব্যক্তিগত ডেটা দিয়ে থাকলে যোগাযোগ করুন, আমরা তা মুছে ফেলব।</p>
+    </section>
+
+    <section class="card" id="bn-11"><h2><span class="num">১১</span>নিরাপত্তা</h2>
+      <p>আপনার তথ্য রক্ষায় আমরা যুক্তিসংগত প্রযুক্তিগত ও সাংগঠনিক ব্যবস্থা নিই, যার মধ্যে অ্যাপ ও আমাদের সার্ভারের মধ্যে এনক্রিপ্টেড সংযোগ (HTTPS/TLS) রয়েছে। কোনো পদ্ধতিই পুরোপুরি নিরাপদ নয়, তাই সম্পূর্ণ নিরাপত্তার নিশ্চয়তা দেওয়া যায় না। অনুগ্রহ করে আপনার ডিভাইস ও অ্যাকাউন্টের তথ্য নিরাপদে রাখুন।</p>
+    </section>
+
+    <section class="card" id="bn-12"><h2><span class="num">১২</span>অফলাইন ও ডিভাইসে থাকা ডেটা</h2>
+      <p>অনেক ফিচার আংশিক বা পুরোপুরি আপনার ডিভাইসেই কাজ করে। লোকালভাবে থাকা ডেটা — যেমন সেটিংস, ডাউনলোড বা তৈরি করা ফাইল এবং অফলাইন কন্টেন্ট — আপনার ডিভাইসেই থাকে এবং অ্যাপে মুছে ফেললে বা অ্যাপ আনইনস্টল করলে সরিয়ে যায়। লোকাল টুল (যেমন ক্যালকুলেটর, কনভার্টার, রিমাইন্ডার, অথবা Windows-এর লোকাল নেটওয়ার্ক ও অডিও টুল) আপনার ডিভাইসেই তথ্য প্রসেস করে, কোনো ফিচারে স্পষ্টভাবে সার্ভার সংযোগ প্রয়োজন না হলে।</p>
+    </section>
+
+    <section class="card" id="bn-13"><h2><span class="num">১৩</span>কুকিজ (এই ওয়েবসাইট)</h2>
+      <p>এই প্রাইভেসি পলিসি পেজটি নিজে কোনো ট্র্যাকিং কুকিজ ব্যবহার করে না এবং ব্যক্তিগত ডেটা সংগ্রহ করে না। হোস্টিং প্ল্যাটফর্ম (GitHub Pages) তাদের নিজস্ব প্রাইভেসি পলিসি অনুযায়ী সার্ভার লগে IP ঠিকানার মতো সাধারণ প্রযুক্তিগত তথ্য প্রসেস করতে পারে।</p>
+    </section>
+
+    <section class="card" id="bn-14"><h2><span class="num">১৪</span>পলিসির পরিবর্তন</h2>
+      <p>আমাদের অ্যাপ বা আইনি প্রয়োজন বদলালে এই পলিসি আপডেট হতে পারে। আপডেট করা সংস্করণ নতুন কার্যকর তারিখসহ এই পেজেই প্রকাশ করা হবে। আপডেটের পর অ্যাপ ব্যবহার চালিয়ে গেলে ধরে নেওয়া হবে আপনি আপডেট করা পলিসি মেনে নিয়েছেন।</p>
+    </section>
+
+    <section class="card" id="bn-15"><h2><span class="num">১৫</span>যোগাযোগ</h2>
+      <p>এই পলিসি বা আপনার ডেটা নিয়ে প্রশ্ন, অনুরোধ বা উদ্বেগ থাকলে:</p>
+      <div class="contact-box">
+        <strong>HT Skills Hub</strong><br>
+        ইমেইল: <a href="mailto:mdahasib1@gmail.com">mdahasib1@gmail.com</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  © 2026 HT Skills Hub · <span class="lang-en">Privacy Policy · Android &amp; Windows</span><span class="lang-bn">প্রাইভেসি পলিসি · Android ও Windows</span><br>
+  <a href="mailto:mdahasib1@gmail.com">mdahasib1@gmail.com</a>
+</footer>
+
+<script>
+function setLang(l){
+  document.body.classList.toggle('bn', l==='bn');
+  document.documentElement.lang = l==='bn' ? 'bn' : 'en';
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  document.getElementById('btn-bn').classList.toggle('active', l==='bn');
+  try{ localStorage.setItem('ht-lang', l); }catch(e){}
+}
+function toggleTheme(){
+  var h=document.documentElement;
+  var next = h.getAttribute('data-theme')==='dark' ? 'light' : 'dark';
+  h.setAttribute('data-theme', next);
+  try{ localStorage.setItem('ht-theme', next); }catch(e){}
+}
+(function(){
+  try{
+    var t=localStorage.getItem('ht-theme');
+    if(t){ document.documentElement.setAttribute('data-theme', t); }
+    else if(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches){
+      document.documentElement.setAttribute('data-theme','dark');
+    }
+    var l=localStorage.getItem('ht-lang');
+    if(l==='bn'){ setLang('bn'); }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
